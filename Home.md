@@ -1,1 +1,1 @@
-![](https://prnt.sc/_hYlK1QJ8GqF)Welcome to the CRNCI wiki!
+![](https://prnt.sc/_hYlK1QJ8GqF)
